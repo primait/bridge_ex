@@ -18,7 +18,7 @@ metadata:
           "type": ["service", "custom", "web", "library"]
         },
         "scanFiles": ["mix.exs"],
-        "dependencies": ["primapy-tracing"],
+        "dependencies": ["bride_ex"],
         "parser": "mix"
       }
   links:
